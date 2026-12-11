@@ -7,6 +7,8 @@ namespace ipp
           extend_dist(ros_utils::get_param<double>(pnh, "extend_dist")),
           extend_radius(ros_utils::get_param<double>(pnh, "extend_radius")),
           prune_radius(ros_utils::get_param<double>(pnh, "prune_radius")),
+          prune_on_recycle(pnh.param<bool>("prune_on_recycle", false)),
+          prune_on_recycle_min_nodes(pnh.param<int>("prune_on_recycle_min_nodes", 0)),
           gen(std::mt19937(rd())),
           z_sample_offsets([&pnh]() {
               std::vector<double> offsets;
@@ -21,6 +23,8 @@ namespace ipp
           distribution_psi(std::uniform_real_distribution<>(-PI, PI - 0.0001)) // OMPL wants [-pi, pi), not [0, 2pi]
     {
         ROS_INFO("Initializing Tigris Planner");
+        ROS_INFO_STREAM("Tigris prune_on_recycle: " << (this->prune_on_recycle ? "true" : "false")
+                        << ", min_nodes: " << this->prune_on_recycle_min_nodes);
         if (this->z_sample_offsets.empty())
         {
             throw std::runtime_error("Tigris requires a non-empty z_sample_offsets parameter");
@@ -213,7 +217,11 @@ namespace ipp
      */
     void Tigris::recycle_tree_from_node(TreeNode *node_ptr, InfoMap &info_map)
     {
-        ROS_INFO_STREAM("Tree size before recycle " << this->nn_data_structure.size());
+        const std::size_t pre_recycle_size = this->nn_data_structure.size();
+        ROS_INFO_STREAM("Tree size before recycle " << pre_recycle_size);
+        this->active_prune_on_recycle = this->prune_on_recycle && (static_cast<int>(pre_recycle_size) >= this->prune_on_recycle_min_nodes);
+        ROS_INFO_STREAM("Recycle re-pruning active: " << (this->active_prune_on_recycle ? "true" : "false")
+                        << " (pre_size=" << pre_recycle_size << ", min_nodes=" << this->prune_on_recycle_min_nodes << ")");
         this->erase_nodes_before_start(node_ptr);
         this->nn_data_structure.clear();
         // TODO need to clear out the nodes that get deleted
@@ -231,7 +239,9 @@ namespace ipp
         this->leaf_node_of_best_path = node_ptr; // Set starting node as best path
         // ROS_INFO_STREAM("Cost reduction is " << cost_reduction);
         // ROS_INFO_STREAM("New best path info gain is " << this->leaf_node_of_best_path->information << " and has cost " << leaf_node_of_best_path->cost.value());
+        this->recycled_nodes_pruned = 0;
         this->add_children_to_tree(info_map, node_ptr);
+        ROS_INFO_STREAM("Recycled nodes pruned: " << this->recycled_nodes_pruned);
         ROS_INFO_STREAM("Size of recycled tree is " << this->nn_data_structure.size());
     }
 
@@ -567,6 +577,9 @@ namespace ipp
     void Tigris::add_children_to_tree(InfoMap &info_map, TreeNode *parent)
     {
         // Update the information and cost of the children and add to tree
+        std::vector<TreeNode *> kept_children;
+        kept_children.reserve(parent->children.size());
+
         for (auto *child : parent->children)
         {
             // Update the information and cost of the child
@@ -578,18 +591,22 @@ namespace ipp
             child->cost = ob::Cost(parent->cost.value() + child->incremental_cost.value());
             child->budget_remaining = parent->budget_remaining - child->incremental_cost.value();
 
-            if(child->cost.value() > max_plan_budget)
+            if (child->cost.value() > max_plan_budget)
             {
                 ROS_DEBUG_STREAM("Child has cost " << child->cost.value() << " which is greater than the max plan budget " << max_plan_budget);
-                // remove child from parent children list
-                parent->children.erase(std::remove(parent->children.begin(), parent->children.end(), child), parent->children.end());
-                // delete child
                 delete_node_and_children(child);
-                return;
+                continue;
             }
 
             child->local_search_map_updates.clear(); // TODO technically could keep this and do a faster update
             child->information = info_map.calc_child_to_root_value(*child, include_edge);
+
+            if (this->active_prune_on_recycle && this->nn_data_structure.size() > 0 && this->should_prune(child, this->prune_radius))
+            {
+                ++this->recycled_nodes_pruned;
+                delete_node_and_children(child);
+                continue;
+            }
 
             if (child->information > this->leaf_node_of_best_path->information)
             {
@@ -597,10 +614,13 @@ namespace ipp
                 // ROS_INFO_STREAM("New best path info gain is " << this->leaf_node_of_best_path->information << " and has cost " << leaf_node_of_best_path->cost.value());
             }
 
+            kept_children.push_back(child);
             // Add the child to the tree
             this->nn_data_structure.add(child);
             Tigris::add_children_to_tree(info_map, child);
         }
+
+        parent->children.swap(kept_children);
     }
 
     // Deletes the node and its children

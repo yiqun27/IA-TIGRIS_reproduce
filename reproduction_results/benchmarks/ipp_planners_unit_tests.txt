@@ -1,0 +1,83 @@
+[==========] Running 28 tests from 5 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from CoverageTestFixture
+[ RUN      ] CoverageTestFixture.test1
+[       OK ] CoverageTestFixture.test1 (1 ms)
+[ RUN      ] CoverageTestFixture.test2
+[       OK ] CoverageTestFixture.test2 (0 ms)
+[ RUN      ] CoverageTestFixture.rotate_M_PI_4
+[       OK ] CoverageTestFixture.rotate_M_PI_4 (0 ms)
+[ RUN      ] CoverageTestFixture.rotate_M_PI_4_swap_corner_order
+[       OK ] CoverageTestFixture.rotate_M_PI_4_swap_corner_order (0 ms)
+[----------] 4 tests from CoverageTestFixture (1 ms total)
+
+[----------] 4 tests from CoverageTestFixtureOffset
+[ RUN      ] CoverageTestFixtureOffset.test1
+[       OK ] CoverageTestFixtureOffset.test1 (0 ms)
+[ RUN      ] CoverageTestFixtureOffset.test2
+[       OK ] CoverageTestFixtureOffset.test2 (0 ms)
+[ RUN      ] CoverageTestFixtureOffset.rotate_M_PI_4
+[       OK ] CoverageTestFixtureOffset.rotate_M_PI_4 (0 ms)
+[ RUN      ] CoverageTestFixtureOffset.rotate_M_PI_4_swap_corner_order
+[       OK ] CoverageTestFixtureOffset.rotate_M_PI_4_swap_corner_order (0 ms)
+[----------] 4 tests from CoverageTestFixtureOffset (0 ms total)
+
+[----------] 6 tests from TestSearchMap
+[ RUN      ] TestSearchMap.checkPointInPolygon
+[       OK ] TestSearchMap.checkPointInPolygon (0 ms)
+[ RUN      ] TestSearchMap.checkPointInPolygonCGAL
+[       OK ] TestSearchMap.checkPointInPolygonCGAL (0 ms)
+[ RUN      ] TestSearchMap.checkCellInPolygon
+[       OK ] TestSearchMap.checkCellInPolygon (0 ms)
+[ RUN      ] TestSearchMap.checkSearchInformationGain
+[       OK ] TestSearchMap.checkSearchInformationGain (4695 ms)
+[ RUN      ] TestSearchMap.checkSearchInformationGainHashmap
+[       OK ] TestSearchMap.checkSearchInformationGainHashmap (4315 ms)
+[ RUN      ] TestSearchMap.checkSearchInformationGainHashmapNoEdge
+[       OK ] TestSearchMap.checkSearchInformationGainHashmapNoEdge (3073 ms)
+[----------] 6 tests from TestSearchMap (12084 ms total)
+
+[----------] 10 tests from SearchMapFixture
+[ RUN      ] SearchMapFixture.FindBoundingBoxFullyWithinTest
+[       OK ] SearchMapFixture.FindBoundingBoxFullyWithinTest (0 ms)
+[ RUN      ] SearchMapFixture.FindBoundingBoxNotFullyWithinTest
+[       OK ] SearchMapFixture.FindBoundingBoxNotFullyWithinTest (0 ms)
+[ RUN      ] SearchMapFixture.FindBoundingBoxFullyWithinEdgeCaseTest
+[       OK ] SearchMapFixture.FindBoundingBoxFullyWithinEdgeCaseTest (0 ms)
+[ RUN      ] SearchMapFixture.FindBoundingBoxNotFullyWithinEdgeCaseTest
+[       OK ] SearchMapFixture.FindBoundingBoxNotFullyWithinEdgeCaseTest (0 ms)
+[ RUN      ] SearchMapFixture.FindBoundingBoxFullyWithinEdgeCaseTest2
+[       OK ] SearchMapFixture.FindBoundingBoxFullyWithinEdgeCaseTest2 (0 ms)
+[ RUN      ] SearchMapFixture.FindBoundingBoxNotFullyWithinEdgeCaseTest3
+[       OK ] SearchMapFixture.FindBoundingBoxNotFullyWithinEdgeCaseTest3 (0 ms)
+[ RUN      ] SearchMapFixture.FindBoundingBoxFullyWithinEdgeCaseTest3
+[       OK ] SearchMapFixture.FindBoundingBoxFullyWithinEdgeCaseTest3 (0 ms)
+[ RUN      ] SearchMapFixture.FindBoundingBoxNotFullyWithinEdgeCaseTest4
+[       OK ] SearchMapFixture.FindBoundingBoxNotFullyWithinEdgeCaseTest4 (0 ms)
+[ RUN      ] SearchMapFixture.FindBoundingBoxFullyWithinEdgeCaseTest4
+[       OK ] SearchMapFixture.FindBoundingBoxFullyWithinEdgeCaseTest4 (0 ms)
+[ RUN      ] SearchMapFixture.FindBoundingBoxFullyWithinSinglePointTest
+[       OK ] SearchMapFixture.FindBoundingBoxFullyWithinSinglePointTest (0 ms)
+[----------] 10 tests from SearchMapFixture (0 ms total)
+
+[----------] 4 tests from TestTigris
+[ RUN      ] TestTigris.FixedWingZSamplingUsesConfiguredBaseAltitude
+[0m[INFO] [1796917496.623591441]: Initializing Tigris Planner[0m
+[0m[INFO] [1796917496.623631742]: Finished initializing Tigris Planner[0m
+[       OK ] TestTigris.FixedWingZSamplingUsesConfiguredBaseAltitude (37 ms)
+[ RUN      ] TestTigris.QuadrotorZSamplingUsesConfiguredOffsets
+[0m[INFO] [1796917496.651743577]: Initializing Tigris Planner[0m
+[0m[INFO] [1796917496.651824179]: Finished initializing Tigris Planner[0m
+[       OK ] TestTigris.QuadrotorZSamplingUsesConfiguredOffsets (28 ms)
+[ RUN      ] TestTigris.MissingZSamplingConfigDefaultsToZeroOffset
+[0m[INFO] [1796917496.719891001]: Initializing Tigris Planner[0m
+[0m[INFO] [1796917496.719925402]: Finished initializing Tigris Planner[0m
+[       OK ] TestTigris.MissingZSamplingConfigDefaultsToZeroOffset (68 ms)
+[ RUN      ] TestTigris.EmptyZSamplingConfigThrows
+[0m[INFO] [1796917496.748990465]: Initializing Tigris Planner[0m
+[       OK ] TestTigris.EmptyZSamplingConfigThrows (29 ms)
+[----------] 4 tests from TestTigris (162 ms total)
+
+[----------] Global test environment tear-down
+[==========] 28 tests from 5 test suites ran. (12247 ms total)
+[  PASSED  ] 28 tests.

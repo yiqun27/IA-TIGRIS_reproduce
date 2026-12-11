@@ -1,0 +1,4 @@
+Trial,Orig_Entropy_Red_%,Imp_Entropy_Red_%,Diff_%,Orig_Max_Tree,Imp_Max_Tree,Orig_Mean_Tree,Imp_Mean_Tree,Orig_Mean_Samples,Imp_Mean_Samples
+Trial 1 (H0=0.0810),34.76,34.02,-0.74,5458,3688,2365.7,1719.7,10607.6,18548.4
+Trial 2 (H0=0.1370),22.09,25.45,3.35,4627,4597,314.6,2261.1,152590.2,20187.1
+Trial 3 (H0=0.3028),13.53,13.64,0.11,8387,6142,4085.4,3077.5,9662.3,17974.8

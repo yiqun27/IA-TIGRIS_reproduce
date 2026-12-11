@@ -97,6 +97,11 @@ namespace ipp
 
         bool replan_loop(InfoMap &info_map, std::vector<double> start_pose, double budget, bool should_clear_tree)
         {
+            if (nodes_to_expand.empty())
+            {
+                ROS_WARN_STREAM("PrimTreeBnB: nodes_to_expand is empty (remaining budget: " << budget << "), ending replan loop cleanly.");
+                return false;
+            }
             TreeNode* node_to_add = nodes_to_expand.front();
             TreeNode* node_add_from = node_to_add->parent;
 

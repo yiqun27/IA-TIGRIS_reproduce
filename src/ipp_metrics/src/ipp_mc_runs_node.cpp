@@ -147,7 +147,10 @@ void PlannerNodeMC::run_mc()
         // } //moved to make_and_publish_plan()
         // Check for ending condition of if drone has reached the end of path
         // TODO also check condition if budget used up (greedy planner? or add to greedy)
-        if (this->waypoint_num == this->current_plan_msg.plan.size() && 
+        double launch_time_guard = 0.0;
+        nh.getParam("/ipp_planners_node/last_launch_time", launch_time_guard);
+        bool elapsed_since_launch = (launch_time_guard > 0.0) && ((ros::Time::now().toSec() - launch_time_guard) > 5.0);
+        if (elapsed_since_launch && this->waypoint_num == this->current_plan_msg.plan.size() &&
                 this->current_plan_msg.plan.size() > 0)
         {
             ROS_INFO("[PlannerNodeMC] Reached end of plan. Starting next sim");
@@ -536,7 +539,7 @@ void PlannerNodeMC::plan_callback(const planner_map_interfaces::Plan &msg)
 void PlannerNodeMC::waypoint_num_callback(const std_msgs::UInt32 &msg)
 {
     //ignore if not executing plan
-    if(execute_plan && !this->current_plan_msg.plan.empty())
+    if(execute_plan && !this->current_plan_msg.plan.empty() && msg.data < this->current_plan_msg.plan.size())
     {
         //access waypoint at given waypoint index
         geometry_msgs::Pose waypoint_pose = this->current_plan_msg.plan[msg.data].position;

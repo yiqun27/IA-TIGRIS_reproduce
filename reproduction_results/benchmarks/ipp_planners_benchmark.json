@@ -1,0 +1,328 @@
+{
+  "context": {
+    "date": "2026-12-10 15:44:57",
+    "host_name": "daceac0ce7ce",
+    "executable": "/workspace/devel/lib/ipp_planners/ipp_planners-benchmark",
+    "num_cpus": 6,
+    "mhz_per_cpu": 2904,
+    "cpu_scaling_enabled": false,
+    "caches": [
+      {
+        "type": "Data",
+        "level": 1,
+        "size": 32000000,
+        "num_sharing": 1
+      },
+      {
+        "type": "Instruction",
+        "level": 1,
+        "size": 32000000,
+        "num_sharing": 1
+      },
+      {
+        "type": "Unified",
+        "level": 2,
+        "size": 256000000,
+        "num_sharing": 1
+      },
+      {
+        "type": "Unified",
+        "level": 3,
+        "size": 9216000000,
+        "num_sharing": 6
+      }
+    ],
+    "load_avg": [0.7,1.16,1.22],
+    "library_build_type": "release"
+  },
+  "benchmarks": [
+    {
+      "name": "BM_SearchMap_Search_Information_Gain_Hashmap/1/10",
+      "run_name": "BM_SearchMap_Search_Information_Gain_Hashmap/1/10",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 216,
+      "real_time": 3.2983002916656309e+06,
+      "cpu_time": 3.2975986111111068e+06,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_Search_Information_Gain_Hashmap/0/10",
+      "run_name": "BM_SearchMap_Search_Information_Gain_Hashmap/0/10",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 233130,
+      "real_time": 2.7204269506293017e+03,
+      "cpu_time": 2.7202423540514123e+03,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_Search_Information_Gain_Hashmap/1/8",
+      "run_name": "BM_SearchMap_Search_Information_Gain_Hashmap/1/8",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 576,
+      "real_time": 1.2090129878469864e+06,
+      "cpu_time": 1.2089411458333274e+06,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_Search_Information_Gain_Hashmap/0/8",
+      "run_name": "BM_SearchMap_Search_Information_Gain_Hashmap/0/8",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 335528,
+      "real_time": 2.1533964080496398e+03,
+      "cpu_time": 2.1532384778617825e+03,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_Estimtate_Belief_And_Reward_Hashmap/10",
+      "run_name": "BM_SearchMap_Estimtate_Belief_And_Reward_Hashmap/10",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 28234,
+      "real_time": 2.4778082418362381e+04,
+      "cpu_time": 2.4775947439257307e+04,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_Estimtate_Belief_And_Reward_Hashmap/8",
+      "run_name": "BM_SearchMap_Estimtate_Belief_And_Reward_Hashmap/8",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 17040,
+      "real_time": 4.4512296772303962e+04,
+      "cpu_time": 4.4507118544601100e+04,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_Search_Information_Gain/1/10",
+      "run_name": "BM_SearchMap_Search_Information_Gain/1/10",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 16,
+      "real_time": 4.7003027375012606e+07,
+      "cpu_time": 4.6969175000000976e+07,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_Search_Information_Gain/0/10",
+      "run_name": "BM_SearchMap_Search_Information_Gain/0/10",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 29,
+      "real_time": 2.4121075137937341e+07,
+      "cpu_time": 2.4119648275862169e+07,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_Search_Information_Gain/1/8",
+      "run_name": "BM_SearchMap_Search_Information_Gain/1/8",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 8,
+      "real_time": 6.5960172625011638e+07,
+      "cpu_time": 6.5958212500000000e+07,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_Search_Information_Gain/0/8",
+      "run_name": "BM_SearchMap_Search_Information_Gain/0/8",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 10,
+      "real_time": 5.4863459800026253e+07,
+      "cpu_time": 5.4860709999999806e+07,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_Estimtate_Belief_And_Reward/10",
+      "run_name": "BM_SearchMap_Estimtate_Belief_And_Reward/10",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 29324,
+      "real_time": 2.4605464261353118e+04,
+      "cpu_time": 2.4604307052243512e+04,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_Estimtate_Belief_And_Reward/8",
+      "run_name": "BM_SearchMap_Estimtate_Belief_And_Reward/8",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 17720,
+      "real_time": 3.9768408013546825e+04,
+      "cpu_time": 3.9766162528215362e+04,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_PointInPoly_Edge_Ours",
+      "run_name": "BM_SearchMap_PointInPoly_Edge_Ours",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 14382928,
+      "real_time": 4.4387152949664483e+01,
+      "cpu_time": 4.3822154988191947e+01,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_PointInPoly_Edge_CGAL",
+      "run_name": "BM_SearchMap_PointInPoly_Edge_CGAL",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 100000000,
+      "real_time": 5.0272700300001816e+00,
+      "cpu_time": 5.0270489999999768e+00,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_PointInPoly_In_Ours",
+      "run_name": "BM_SearchMap_PointInPoly_In_Ours",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 16634036,
+      "real_time": 4.1915922810313425e+01,
+      "cpu_time": 4.1892190205672698e+01,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_PointInPoly_In_CGAL",
+      "run_name": "BM_SearchMap_PointInPoly_In_CGAL",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 54397916,
+      "real_time": 1.3677977240894002e+01,
+      "cpu_time": 1.3676518416624685e+01,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_PointInPoly_Out_Ours",
+      "run_name": "BM_SearchMap_PointInPoly_Out_Ours",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 14889872,
+      "real_time": 4.6524626941063786e+01,
+      "cpu_time": 4.6520487214397015e+01,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_PointInPoly_Out_CGAL",
+      "run_name": "BM_SearchMap_PointInPoly_Out_CGAL",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 127423550,
+      "real_time": 4.0243395353512001e+00,
+      "cpu_time": 4.0240928776511149e+00,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_PointInPoly_Rand_Ours_NoOpt",
+      "run_name": "BM_SearchMap_PointInPoly_Rand_Ours_NoOpt",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 9724437,
+      "real_time": 8.0582132723949940e+01,
+      "cpu_time": 8.0578330652973435e+01,
+      "time_unit": "ns"
+    },
+    {
+      "name": "BM_SearchMap_PointInPoly_Rand_CGAL_NoOpt",
+      "run_name": "BM_SearchMap_PointInPoly_Rand_CGAL_NoOpt",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 15330776,
+      "real_time": 4.5923214193487219e+01,
+      "cpu_time": 4.5920291314673982e+01,
+      "time_unit": "ns"
+    },
+    {
+      "name": "SearchMapFixture/BM_SearchMap_Cell_Inside_xy_Poly/1",
+      "run_name": "SearchMapFixture/BM_SearchMap_Cell_Inside_xy_Poly/1",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 9255697,
+      "real_time": 7.4518783944648064e+01,
+      "cpu_time": 7.4514755614838577e+01,
+      "time_unit": "ns"
+    },
+    {
+      "name": "SearchMapFixture/BM_SearchMap_Cell_Inside_xy_Poly/0",
+      "run_name": "SearchMapFixture/BM_SearchMap_Cell_Inside_xy_Poly/0",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 3532355,
+      "real_time": 2.0458104069378768e+02,
+      "cpu_time": 2.0457029375586441e+02,
+      "time_unit": "ns"
+    },
+    {
+      "name": "SearchMapFixture/BM_SearchMap_Cell_Inside_xy_Poly_Changing_Bounds/1",
+      "run_name": "SearchMapFixture/BM_SearchMap_Cell_Inside_xy_Poly_Changing_Bounds/1",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 1476161,
+      "real_time": 4.2989636496319474e+02,
+      "cpu_time": 4.2988786453510653e+02,
+      "time_unit": "ns"
+    },
+    {
+      "name": "SearchMapFixture/BM_SearchMap_Cell_Inside_xy_Poly_Changing_Bounds/0",
+      "run_name": "SearchMapFixture/BM_SearchMap_Cell_Inside_xy_Poly_Changing_Bounds/0",
+      "run_type": "iteration",
+      "repetitions": 0,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 1241386,
+      "real_time": 5.6764272192534315e+02,
+      "cpu_time": 5.6759710517115877e+02,
+      "time_unit": "ns"
+    }
+  ]
+}

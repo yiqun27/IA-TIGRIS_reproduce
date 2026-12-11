@@ -11,3 +11,9 @@ __pycache__/
 *.code-workspace
 
 src/ipp_metrics/sim_mc_runs/
+
+# Local raw simulation outputs & temporary diagnostic configs (kept out of git; archived locally)
+mc_results_15000m_10trials/
+tier1_results/
+src/ipp_metrics/config/mc_test_*.yaml
+src/ipp_metrics/config/mc_batch1_part2_t3_t10.yaml

@@ -36,6 +36,8 @@ namespace ipp
         std::uniform_int_distribution<std::size_t> z_offset_distribution;
         std::uniform_real_distribution<> distribution_psi;
         double sample_altitude();
+        std::size_t recycled_nodes_pruned = 0;
+        bool active_prune_on_recycle = false;
 
         /* TREE INFORMATION */
         TreeNode *tree_root;           // where the drone starts
@@ -50,6 +52,8 @@ namespace ipp
         double extend_dist;
         double extend_radius;
         double prune_radius;
+        bool prune_on_recycle;
+        int prune_on_recycle_min_nodes;
 
         // ratio version of tree params, if set by user
         double extend_dist_ratio;

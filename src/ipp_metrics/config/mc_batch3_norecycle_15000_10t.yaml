@@ -1,0 +1,30 @@
+# Batch 3: IA-TIGRIS replanning without tree recycling (ablation) on 15,000 m budget, first 10 fixed seeds
+planner_types:
+- ia-tigris
+
+number_of_trials: 10
+
+execute_plan: True
+log_search_map_metrics: True
+sample_plan_request_randomly: True
+reset_map_every_plan_request: True
+
+min_num_targets: 4
+max_num_targets: 20
+min_sigma: 2
+max_sigma: 15
+min_confidence: 0.05
+max_confidence: 0.5
+
+map_bounds: 5000
+
+drone_speed: 50.0
+planning_time: 10.0
+min_budget: 15000
+max_budget: 15000
+
+seconds_until_auto_replan: 0.1
+clear_tree_on_auto_replan: true
+
+seed_1: [418176, 353985, 663266, 410061, 357341, 822580, 220829, 960628, 438803, 775014]
+seed_2: [336260, 298547, 140157, 609920, 832928, 847203, 205830, 301255, 150410, 85816]

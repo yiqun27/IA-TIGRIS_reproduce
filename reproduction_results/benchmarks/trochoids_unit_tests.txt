@@ -1,0 +1,152 @@
+[==========] Running 66 tests from 4 test suites.
+[----------] Global test environment set-up.
+[----------] 16 tests from TrochoidTestFixture
+[ RUN      ] TrochoidTestFixture.wind_trochoid_single
+[       OK ] TrochoidTestFixture.wind_trochoid_single (4 ms)
+[ RUN      ] TrochoidTestFixture.failure_case1
+[       OK ] TrochoidTestFixture.failure_case1 (2 ms)
+[ RUN      ] TrochoidTestFixture.failure_case2
+[       OK ] TrochoidTestFixture.failure_case2 (4 ms)
+[ RUN      ] TrochoidTestFixture.failure_case3
+[       OK ] TrochoidTestFixture.failure_case3 (5 ms)
+[ RUN      ] TrochoidTestFixture.failure_case4
+[       OK ] TrochoidTestFixture.failure_case4 (5 ms)
+[ RUN      ] TrochoidTestFixture.failure_case5
+[       OK ] TrochoidTestFixture.failure_case5 (6 ms)
+[ RUN      ] TrochoidTestFixture.failure_case7
+[       OK ] TrochoidTestFixture.failure_case7 (10 ms)
+[ RUN      ] TrochoidTestFixture.failure_case8
+[       OK ] TrochoidTestFixture.failure_case8 (5 ms)
+[ RUN      ] TrochoidTestFixture.failure_case9
+[       OK ] TrochoidTestFixture.failure_case9 (6 ms)
+[ RUN      ] TrochoidTestFixture.failure_case10
+[       OK ] TrochoidTestFixture.failure_case10 (7 ms)
+[ RUN      ] TrochoidTestFixture.failure_case11
+[       OK ] TrochoidTestFixture.failure_case11 (7 ms)
+[ RUN      ] TrochoidTestFixture.failure_case12
+[       OK ] TrochoidTestFixture.failure_case12 (5 ms)
+[ RUN      ] TrochoidTestFixture.failure_case13
+[       OK ] TrochoidTestFixture.failure_case13 (10 ms)
+[ RUN      ] TrochoidTestFixture.failure_case14
+[       OK ] TrochoidTestFixture.failure_case14 (6 ms)
+[ RUN      ] TrochoidTestFixture.failure_case15
+[       OK ] TrochoidTestFixture.failure_case15 (12 ms)
+[ RUN      ] TrochoidTestFixture.failure_case16
+[       OK ] TrochoidTestFixture.failure_case16 (6 ms)
+[----------] 16 tests from TrochoidTestFixture (100 ms total)
+
+[----------] 11 tests from DubinsTestFixture
+[ RUN      ] DubinsTestFixture.dubins_matrix_test_random
+[       OK ] DubinsTestFixture.dubins_matrix_test_random (141 ms)
+[ RUN      ] DubinsTestFixture.failure_case_dubins_matrix
+[       OK ] DubinsTestFixture.failure_case_dubins_matrix (1 ms)
+[ RUN      ] DubinsTestFixture.failure_case_dubins_matrix2
+[       OK ] DubinsTestFixture.failure_case_dubins_matrix2 (0 ms)
+[ RUN      ] DubinsTestFixture.failure_case_dubins_matrix3
+[       OK ] DubinsTestFixture.failure_case_dubins_matrix3 (0 ms)
+[ RUN      ] DubinsTestFixture.failure_case_dubins_matrix4
+[       OK ] DubinsTestFixture.failure_case_dubins_matrix4 (0 ms)
+[ RUN      ] DubinsTestFixture.failure_case_dubins_four_r1_1
+[       OK ] DubinsTestFixture.failure_case_dubins_four_r1_1 (0 ms)
+[ RUN      ] DubinsTestFixture.failure_case_dubins_four_r1_2
+[       OK ] DubinsTestFixture.failure_case_dubins_four_r1_2 (0 ms)
+[ RUN      ] DubinsTestFixture.dubins_a12
+[       OK ] DubinsTestFixture.dubins_a12 (0 ms)
+[ RUN      ] DubinsTestFixture.dubins_a22
+[       OK ] DubinsTestFixture.dubins_a22 (0 ms)
+[ RUN      ] DubinsTestFixture.dubins_a22_equal_alpha_beta
+[       OK ] DubinsTestFixture.dubins_a22_equal_alpha_beta (0 ms)
+[ RUN      ] DubinsTestFixture.fail_case_8_tests
+[       OK ] DubinsTestFixture.fail_case_8_tests (0 ms)
+[----------] 11 tests from DubinsTestFixture (142 ms total)
+
+[----------] 38 tests from TestTrochoids
+[ RUN      ] TestTrochoids.trochoid_analytical_straight
+[       OK ] TestTrochoids.trochoid_analytical_straight (0 ms)
+[ RUN      ] TestTrochoids.trochoid_numerical_straight
+[       OK ] TestTrochoids.trochoid_numerical_straight (4 ms)
+[ RUN      ] TestTrochoids.trochoid_analytical_straight_y
+[       OK ] TestTrochoids.trochoid_analytical_straight_y (0 ms)
+[ RUN      ] TestTrochoids.trochoid_numerical_straight_y
+[       OK ] TestTrochoids.trochoid_numerical_straight_y (7 ms)
+[ RUN      ] TestTrochoids.trochoid_large_radius_analytical
+[       OK ] TestTrochoids.trochoid_large_radius_analytical (0 ms)
+[ RUN      ] TestTrochoids.trochoid_large_radius_numerical
+[       OK ] TestTrochoids.trochoid_large_radius_numerical (18 ms)
+[ RUN      ] TestTrochoids.trochoid_test_max_kappa_limit_analytical
+[       OK ] TestTrochoids.trochoid_test_max_kappa_limit_analytical (1 ms)
+[ RUN      ] TestTrochoids.trochoid_test_max_kappa_limit_numerical
+[       OK ] TestTrochoids.trochoid_test_max_kappa_limit_numerical (3 ms)
+[ RUN      ] TestTrochoids.trochoid_large_radius_slow_analytical
+[       OK ] TestTrochoids.trochoid_large_radius_slow_analytical (0 ms)
+[ RUN      ] TestTrochoids.trochoid_large_radius_slow_numerical
+[       OK ] TestTrochoids.trochoid_large_radius_slow_numerical (19 ms)
+[ RUN      ] TestTrochoids.trochoid_analytical_rsr
+[       OK ] TestTrochoids.trochoid_analytical_rsr (0 ms)
+[ RUN      ] TestTrochoids.trochoid_test_ccc_numerical
+[       OK ] TestTrochoids.trochoid_test_ccc_numerical (18 ms)
+[ RUN      ] TestTrochoids.trochoid_test_ccc_analytical
+[       OK ] TestTrochoids.trochoid_test_ccc_analytical (1 ms)
+[ RUN      ] TestTrochoids.trochoid_rsr_numerical
+[       OK ] TestTrochoids.trochoid_rsr_numerical (3 ms)
+[ RUN      ] TestTrochoids.trochoid_analytical_rsl
+[       OK ] TestTrochoids.trochoid_analytical_rsl (0 ms)
+[ RUN      ] TestTrochoids.trochoid_numerical_rsl
+[       OK ] TestTrochoids.trochoid_numerical_rsl (4 ms)
+[ RUN      ] TestTrochoids.trochoid_large_radius_analytical_wind
+[       OK ] TestTrochoids.trochoid_large_radius_analytical_wind (8 ms)
+[ RUN      ] TestTrochoids.trochoid_large_radius_numerical_wind
+[       OK ] TestTrochoids.trochoid_large_radius_numerical_wind (11 ms)
+[ RUN      ] TestTrochoids.trochoid_test_max_kappa_limit_analytical_wind
+[       OK ] TestTrochoids.trochoid_test_max_kappa_limit_analytical_wind (4 ms)
+[ RUN      ] TestTrochoids.trochoid_test_max_kappa_limit_numerical_wind
+[       OK ] TestTrochoids.trochoid_test_max_kappa_limit_numerical_wind (12 ms)
+[ RUN      ] TestTrochoids.trochoid_large_radius_slow_analytical_wind
+[       OK ] TestTrochoids.trochoid_large_radius_slow_analytical_wind (2 ms)
+[ RUN      ] TestTrochoids.trochoid_large_radius_slow_numerical_wind
+[       OK ] TestTrochoids.trochoid_large_radius_slow_numerical_wind (8 ms)
+[ RUN      ] TestTrochoids.trochoid_analytical_straight_altitude
+[       OK ] TestTrochoids.trochoid_analytical_straight_altitude (0 ms)
+[ RUN      ] TestTrochoids.trochoid_numerical_straight_altitude
+[       OK ] TestTrochoids.trochoid_numerical_straight_altitude (5 ms)
+[ RUN      ] TestTrochoids.trochoid_large_radius_analytical_altitude
+[       OK ] TestTrochoids.trochoid_large_radius_analytical_altitude (0 ms)
+[ RUN      ] TestTrochoids.trochoid_large_radius_numerical_altitude
+[       OK ] TestTrochoids.trochoid_large_radius_numerical_altitude (18 ms)
+[ RUN      ] TestTrochoids.trochoid_test_max_kappa_limit_analytical_altitude
+[       OK ] TestTrochoids.trochoid_test_max_kappa_limit_analytical_altitude (0 ms)
+[ RUN      ] TestTrochoids.trochoid_test_max_kappa_limit_numerical_altitude
+[       OK ] TestTrochoids.trochoid_test_max_kappa_limit_numerical_altitude (4 ms)
+[ RUN      ] TestTrochoids.trochoid_large_radius_slow_analytical_altitude
+[       OK ] TestTrochoids.trochoid_large_radius_slow_analytical_altitude (0 ms)
+[ RUN      ] TestTrochoids.trochoid_large_radius_slow_numerical_altitude
+[       OK ] TestTrochoids.trochoid_large_radius_slow_numerical_altitude (19 ms)
+[ RUN      ] TestTrochoids.trochoid_analytical_rsr_altitude
+[       OK ] TestTrochoids.trochoid_analytical_rsr_altitude (0 ms)
+[ RUN      ] TestTrochoids.trochoid_rsr_numerical_altitude
+[       OK ] TestTrochoids.trochoid_rsr_numerical_altitude (4 ms)
+[ RUN      ] TestTrochoids.trochoid_analytical_rsl_altitude
+[       OK ] TestTrochoids.trochoid_analytical_rsl_altitude (0 ms)
+[ RUN      ] TestTrochoids.trochoid_numerical_rsl_altitude
+[       OK ] TestTrochoids.trochoid_numerical_rsl_altitude (3 ms)
+[ RUN      ] TestTrochoids.trochoid_compare_methods_random_analytical
+[       OK ] TestTrochoids.trochoid_compare_methods_random_analytical (365 ms)
+[ RUN      ] TestTrochoids.trochoid_compare_methods_random_wind
+[       OK ] TestTrochoids.trochoid_compare_methods_random_wind (839 ms)
+[ RUN      ] TestTrochoids.test1
+[       OK ] TestTrochoids.test1 (4 ms)
+[ RUN      ] TestTrochoids.trochoid_analytical_failure_case1
+[       OK ] TestTrochoids.trochoid_analytical_failure_case1 (4 ms)
+[----------] 38 tests from TestTrochoids (1391 ms total)
+
+[----------] 1 test from TestTrochoidsDecimation
+[ RUN      ] TestTrochoidsDecimation.test_decimation_by_distance
+[       OK ] TestTrochoidsDecimation.test_decimation_by_distance (1674 ms)
+[----------] 1 test from TestTrochoidsDecimation (1674 ms total)
+
+[----------] Global test environment tear-down
+[==========] 66 tests from 4 test suites ran. (3307 ms total)
+[  PASSED  ] 66 tests.
+
+  YOU HAVE 15 DISABLED TESTS
+
